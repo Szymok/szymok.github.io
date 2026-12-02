@@ -46,6 +46,7 @@ latest_posts:
       <li><span class="cv-year">{{ r.year }}</span><span><strong>{{ r.title }}</strong>, {{ r.field }} ({{ r.specialization }})<br>{{ r.institution }}</span></li>
       {% endfor %}
     </ul>
+
   </div>
 
   <aside>
@@ -63,6 +64,7 @@ latest_posts:
       <li>{{ i }} <span class="cv-year">{{ y.year }}</span></li>
       {% endfor %}{% endfor %}
     </ul>
+
   </aside>
 </div>
 
