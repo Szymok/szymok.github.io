@@ -29,6 +29,16 @@ Wybierz platformę, żeby zobaczyć wpisy z bloga o niej i moje ułatwienia do p
 
 <ul class="tools-list">
   <li class="tools-card">
+    <h2><a href="{{ '/garden/' | relative_url }}">Ogród wiedzy</a></h2>
+    <p>Notatki robocze z Data Governance, Data Quality i AI, zbierane na bieżąco.</p>
+    <p class="tools-tags">DG · DQ · AI · notatki</p>
+  </li>
+  <li class="tools-card">
+    <h2><a href="{{ '/audyt-data-quality/' | relative_url }}">Audyt jakości danych</a></h2>
+    <p>Pomiar jakości danych w sześciu wymiarach i plan na 90 dni. Stała cena, bez kupowania licencji.</p>
+    <p class="tools-tags">DQ · usługa · audyt</p>
+  </li>
+  <li class="tools-card">
     <h2><a href="{{ '/narzedzia/profil-danych/' | relative_url }}">Profil danych CSV</a></h2>
     <p>Wgraj plik CSV i sprawdź kompletność, unikalność i ważność danych z semaforem. Plik nie opuszcza Twojej przeglądarki.</p>
     <p class="tools-tags">DQ · profilowanie · CSV</p>
