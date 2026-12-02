@@ -31,28 +31,31 @@ latest_posts:
   <p class="home-lead">Audyt jakości danych dla firm: wynik w sześciu wymiarach i plan na 90 dni.</p>
   <p>Mierzę, jak bardzo dane w Twojej firmie są zepsute, wskazuję, co naprawić najpierw, i zostawiam plan działania. Stała cena, bez kupowania licencji.</p>
   <p class="home-actions">
-    <a class="home-btn" href="/audyt-data-quality/">Zobacz ofertę audytu</a>
-    <a class="home-btn home-btn-ghost" href="/dojrzalosc-dq/">Zrób test dojrzałości (5 min)</a>
-  </p>
+    <a class="home-btn" href="/audyt-data-quality/">Zobacz ofertę audytu</a>  </p>
 </div>
 
-## Zacznij tutaj
+{% assign exp = site.data.cv | where: "title", "Doświadczenie zawodowe" | first %}
+{% assign edu = site.data.cv | where: "title", "Edukacja" | first %}
 
-<div class="home-cards">
-  <a class="home-card" href="/dojrzalosc-dq/"><strong>Test dojrzałości Data Quality</strong><span>12 pytań, 5 minut, wynik w 6 obszarach i trzy rzeczy na start.</span></a>
-  <a class="home-card" href="/scorecard/"><strong>Arkusz Scorecard</strong><span>Zmierz pierwszy zbiór danych samodzielnie, w sześciu wymiarach.</span></a>
-  <a class="home-card" href="/blog/2026/data-quality-dimensions/"><strong>Wymiary jakości danych</strong><span>Artykuł startowy: 6 wymiarów, metryki i najczęstsze błędy wdrożeń.</span></a>
-</div>
+## Doświadczenie
 
-## O mnie
+<ul class="cv-list">
+  {% for r in exp.contents %}
+  <li><span class="cv-year">{{ r.year }}</span><strong>{{ r.title }}</strong>, {{ r.institution }}</li>
+  {% endfor %}
+</ul>
 
-Specjalizuję się w `zarządzaniu danymi` i `jakości danych`, pomagając organizacjom budować fundamenty pod wiarygodne analizy i decyzje biznesowe. Na co dzień pracuję z platformą `Ataccama` — wdrażam procesy Data Governance, Data Quality i Master Data Management.
+## Edukacja
 
-Na tym blogu będę pisał głównie o **AI**, **Data Governance & Quality** oraz **self-hostingu**. Chcę dzielić się tu swoimi doświadczeniami, dokumentując drogowskazy w świecie danych, automatyzacji oraz hostowania własnych usług.
+<ul class="cv-list">
+  {% for r in edu.contents %}
+  <li><span class="cv-year">{{ r.year }}</span><strong>{{ r.title }}</strong>, {{ r.institution }}</li>
+  {% endfor %}
+</ul>
 
-Dłuższe omówienia znajdziesz na [blogu](/blog/), a moje notatki robocze z Data Governance, Data Quality i AI zbieram w [ogrodzie wiedzy](/garden/). Dobry punkt startowy: [wymiary jakości danych](/blog/2026/data-quality-dimensions/).
+## Linki
 
-Wcześniej pracowałem jako Data Consultant (Hogart/Pernod Ricard), Junior Data Engineer (No Fluff Jobs) oraz Data Scout (Statscore). Jestem absolwentem `Informatyki i Ekonometrii` na Uniwersytecie Gdańskim.
+[Blog](/blog/) · [Ogród wiedzy](/garden/) · [Narzędzia](/narzedzia/)
 
 <style>
   .home-hero { margin: 0 0 1.5rem; padding: 1.25rem 1.5rem; border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-left: 6px solid var(--global-theme-color, #1d4b8f); border-radius: 8px; }
@@ -63,9 +66,7 @@ Wcześniej pracowałem jako Data Consultant (Hogart/Pernod Ricard), Junior Data 
   html[data-theme="dark"] .home-btn:not(.home-btn-ghost), html[data-theme="dark"] .home-btn:not(.home-btn-ghost):hover { color: #1c1c1d; }
   .home-btn-ghost { background: transparent; color: var(--global-theme-color, #1d4b8f); }
   .home-btn-ghost:hover, .home-btn-ghost:focus-visible { color: var(--global-theme-color, #1d4b8f); background: color-mix(in srgb, var(--global-theme-color, #1d4b8f) 10%, transparent); }
-  .home-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); gap: 0.75rem; margin: 0.75rem 0 1.5rem; }
-  .home-card { display: block; padding: 0.9rem 1rem; border: 1px solid color-mix(in srgb, currentColor 20%, transparent); border-radius: 8px; color: inherit; text-decoration: none; }
-  .home-card:hover, .home-card:focus-visible { border-color: var(--global-theme-color, #1d4b8f); text-decoration: none; }
-  .home-card strong { display: block; color: var(--global-theme-color, #1d4b8f); }
-  .home-card span { display: block; margin-top: 0.25rem; font-size: 0.9rem; opacity: 0.85; }
+  .cv-list { list-style: none; padding: 0; margin: 0 0 1.5rem; }
+  .cv-list li { display: flex; gap: 1rem; padding: 0.35rem 0; }
+  .cv-year { flex: 0 0 9rem; font-size: 0.85rem; opacity: 0.7; }
 </style>
