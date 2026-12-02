@@ -3,15 +3,6 @@ layout: about
 title: about
 permalink: /
 description: "Szymon Kowalewski, Data Governance Specialist. Audyt jakości danych dla firm, test dojrzałości Data Quality oraz blog o Data Governance, Data Quality, AI i self-hostingu."
-subtitle: <a href='/blog/'>Data Governance · Data Quality · AI · Self-hosting</a>
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: true # crops the image to make it circular
-  more_info: >
-    <p>Data Governance Specialist</p>
-    <p>Trójmiasto</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,46 +18,72 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-<div class="home-hero">
-  <p class="home-lead">Audyt jakości danych dla firm: wynik w sześciu wymiarach i plan na 90 dni.</p>
-  <p>Mierzę, jak bardzo dane w Twojej firmie są zepsute, wskazuję, co naprawić najpierw, i zostawiam plan działania. Stała cena, bez kupowania licencji.</p>
-  <p class="home-actions">
-    <a class="home-btn" href="/audyt-data-quality/">Zobacz ofertę audytu</a>  </p>
-</div>
-
 {% assign exp = site.data.cv | where: "title", "Doświadczenie zawodowe" | first %}
 {% assign edu = site.data.cv | where: "title", "Edukacja" | first %}
+{% assign certs = site.data.cv | where: "title", "Kursy i certyfikaty" | first %}
 
-## Doświadczenie
+<section class="home-hero">
+  <img class="home-icon" src="{{ '/assets/img/face-icon.png' | relative_url }}" alt="Szymon Kowalewski" width="105" height="135">
+  <p class="home-lead">
+    Audyt <span class="home-accent">jakości danych</span> dla firm: wynik w sześciu wymiarach i plan na 90 dni.<br>
+    <a class="home-tag" href="/audyt-data-quality/">Zobacz ofertę audytu →</a>
+  </p>
+</section>
 
-<ul class="cv-list">
-  {% for r in exp.contents %}
-  <li><span class="cv-year">{{ r.year }}</span><strong>{{ r.title }}</strong>, {{ r.institution }}</li>
-  {% endfor %}
-</ul>
+<div class="home-grid">
+  <div>
+    <h2 class="home-label">Doświadczenie</h2>
+    <ul class="cv-list">
+      {% for r in exp.contents %}
+      <li><span class="cv-year">{{ r.year }}</span><span><strong>{{ r.title }}</strong><br>{{ r.institution }}
+        <ul class="cv-desc">{% for d in r.description limit: 2 %}<li>{{ d }}</li>{% endfor %}</ul></span></li>
+      {% endfor %}
+    </ul>
 
-## Edukacja
+    <h2 class="home-label">Edukacja</h2>
+    <ul class="cv-list">
+      {% for r in edu.contents %}
+      <li><span class="cv-year">{{ r.year }}</span><span><strong>{{ r.title }}</strong>, {{ r.field }} ({{ r.specialization }})<br>{{ r.institution }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
 
-<ul class="cv-list">
-  {% for r in edu.contents %}
-  <li><span class="cv-year">{{ r.year }}</span><strong>{{ r.title }}</strong>, {{ r.institution }}</li>
-  {% endfor %}
-</ul>
+  <aside>
+    <h2 class="home-label">Umiejętności</h2>
+    <ul class="home-links home-skills">
+      <li><strong>Data</strong> Data Governance, Data Quality, MDM, Ataccama ONE</li>
+      <li><strong>Inżynieria</strong> Python, SQL, dbt, Snowflake, ETL, SAP Data Services</li>
+      <li><strong>BI</strong> Qlik Sense, QlikView, Tableau, Google Analytics</li>
+      <li><strong>Self-hosting i ML</strong> Docker, web scraping, ML/NLP</li>
+    </ul>
 
-## Linki
-
-[Blog](/blog/) · [Ogród wiedzy](/garden/) · [Narzędzia](/narzedzia/)
+    <h2 class="home-label">Certyfikaty</h2>
+    <ul class="home-links">
+      {% assign cert_years = certs.contents | sort: "year" | reverse %}{% for y in cert_years %}{% for i in y.items %}
+      <li>{{ i }} <span class="cv-year">{{ y.year }}</span></li>
+      {% endfor %}{% endfor %}
+    </ul>
+  </aside>
+</div>
 
 <style>
-  .home-hero { margin: 0 0 1.5rem; padding: 1.25rem 1.5rem; border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-left: 6px solid var(--global-theme-color, #1d4b8f); border-radius: 8px; }
-  .home-lead { margin: 0 0 0.5rem; font-size: 1.35rem; font-weight: 700; line-height: 1.25; }
-  .home-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 0; }
-  .home-btn { display: inline-block; padding: 0.55rem 1.1rem; border: 2px solid var(--global-theme-color, #1d4b8f); border-radius: 6px; background: var(--global-theme-color, #1d4b8f); color: #fff; font-weight: 600; text-decoration: none; }
-  .home-btn:hover, .home-btn:focus-visible { filter: brightness(1.12); color: #fff; text-decoration: none; }
-  html[data-theme="dark"] .home-btn:not(.home-btn-ghost), html[data-theme="dark"] .home-btn:not(.home-btn-ghost):hover { color: #1c1c1d; }
-  .home-btn-ghost { background: transparent; color: var(--global-theme-color, #1d4b8f); }
-  .home-btn-ghost:hover, .home-btn-ghost:focus-visible { color: var(--global-theme-color, #1d4b8f); background: color-mix(in srgb, var(--global-theme-color, #1d4b8f) 10%, transparent); }
-  .cv-list { list-style: none; padding: 0; margin: 0 0 1.5rem; }
-  .cv-list li { display: flex; gap: 1rem; padding: 0.35rem 0; }
-  .cv-year { flex: 0 0 9rem; font-size: 0.85rem; opacity: 0.7; }
+  .home-hero { display: flex; align-items: center; gap: 1.5rem; margin: 1rem 0 3rem; }
+  .home-icon { flex: 0 0 auto; width: 105px; height: auto; }
+  html[data-theme="dark"] .home-icon { filter: invert(1); }
+  .cv-desc { margin: 0.4rem 0 0; padding-left: 1.1rem; font-size: 0.85rem; list-style: disc; opacity: 0.85; }
+  .cv-list .cv-desc li { display: list-item; padding: 0.1rem 0; }
+  .home-skills strong { display: block; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; opacity: 0.6; }
+  .home-skills li { padding: 0.4rem 0; }
+  .home-lead { margin: 0; font-size: 1.6rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; }
+  .home-accent { color: var(--global-theme-color, #1d4b8f); font-weight: 700; }
+  .home-tag { display: inline-block; margin-top: 0.5rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; }
+  .home-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+  @media (min-width: 768px) { .home-grid { grid-template-columns: 2fr 1fr; gap: 3rem; } }
+  @media (max-width: 575px) { .home-hero { flex-direction: column; text-align: center; } .cv-list li { flex-direction: column; gap: 0.15rem; } }
+  .home-label { margin: 0 0 1rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; opacity: 0.6; }
+  .cv-list, .home-links { list-style: none; padding: 0; margin: 0 0 2rem; }
+  .cv-list li { display: flex; gap: 1rem; padding: 0.5rem 0; }
+  .cv-year { flex: 0 0 8rem; font-size: 0.8rem; opacity: 0.7; }
+  .home-links li { padding: 0.25rem 0; }
+  .home-links .cv-year { margin-left: 0.4rem; }
 </style>

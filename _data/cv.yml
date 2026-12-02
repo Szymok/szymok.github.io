@@ -13,11 +13,15 @@
   contents:
     - title: Magister
       institution: Uniwersytet Gdański
+      field: Informatyka i Ekonometria
+      specialization: Analiza danych w Big Data
       year: 2023
       description:
         - Temat pracy mgr. "Przewidywanie widełek płacowych w ogłoszeniach o pracę na polskim rynku przy użyciu modeli DL oraz NLP"
     - title: Licencjat
       institution: Uniwersytet Gdański
+      field: Informatyka i Ekonometria
+      specialization: Analiza danych
       year: 2021
       description:
         - Temat pracy lic. "Analiza danych i zastosowanie modeli uczenia maszynowego na przykładach organizacji AZS i NCAA"
