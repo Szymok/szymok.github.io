@@ -223,6 +223,8 @@ W kolejnych artykułach planuję zagłębić się w praktyczne aspekty **Master 
 > 📊 **Do pobrania:** [Data Quality Scorecard (Excel)](/scorecard/) — arkusz z regułami, progami i semaforem opisanymi w tym artykule.
 >
 > 🧭 **Sprawdź, gdzie jesteś:** [test dojrzałości Data Quality](/dojrzalosc-dq/) (12 pytań, 5 minut).
+>
+> ⚽ **Wymiary na prawdziwych danych:** projekt [football-dq](https://git.skszymon.eu/football-dq) opisuje reguły w tych samych sześciu wymiarach i stosuje je do danych piłkarskich z kilku publicznych źródeł.
 
 ---
 
