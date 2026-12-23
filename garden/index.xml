@@ -6,65 +6,65 @@
       <description>Last 10 notes on 🪴 Ogród Wiedzy</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>virtualization</title>
-    <link>https://skszymon.eu/garden/tags/virtualization</link>
-    <guid>https://skszymon.eu/garden/tags/virtualization</guid>
+    <title>assets</title>
+    <link>https://skszymon.eu/garden/tags/assets</link>
+    <guid>https://skszymon.eu/garden/tags/assets</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>trino</title>
-    <link>https://skszymon.eu/garden/tags/trino</link>
-    <guid>https://skszymon.eu/garden/tags/trino</guid>
+    <title>templateengine</title>
+    <link>https://skszymon.eu/garden/tags/templateengine</link>
+    <guid>https://skszymon.eu/garden/tags/templateengine</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>presto</title>
-    <link>https://skszymon.eu/garden/tags/presto</link>
-    <guid>https://skszymon.eu/garden/tags/presto</guid>
+    <title>pythontemplates</title>
+    <link>https://skszymon.eu/garden/tags/pythontemplates</link>
+    <guid>https://skszymon.eu/garden/tags/pythontemplates</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>denodo</title>
-    <link>https://skszymon.eu/garden/tags/denodo</link>
-    <guid>https://skszymon.eu/garden/tags/denodo</guid>
+    <title>columnar-format</title>
+    <link>https://skszymon.eu/garden/tags/columnar-format</link>
+    <guid>https://skszymon.eu/garden/tags/columnar-format</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>logical-warehouse</title>
-    <link>https://skszymon.eu/garden/tags/logical-warehouse</link>
-    <guid>https://skszymon.eu/garden/tags/logical-warehouse</guid>
+    <title>transformacje-danych</title>
+    <link>https://skszymon.eu/garden/tags/transformacje-danych</link>
+    <guid>https://skszymon.eu/garden/tags/transformacje-danych</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>functional-programming</title>
-    <link>https://skszymon.eu/garden/tags/functional-programming</link>
-    <guid>https://skszymon.eu/garden/tags/functional-programming</guid>
+    <title>analytics-engineering</title>
+    <link>https://skszymon.eu/garden/tags/analytics-engineering</link>
+    <guid>https://skszymon.eu/garden/tags/analytics-engineering</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>python</title>
-    <link>https://skszymon.eu/garden/tags/python</link>
-    <guid>https://skszymon.eu/garden/tags/python</guid>
+    <title>cdc</title>
+    <link>https://skszymon.eu/garden/tags/cdc</link>
+    <guid>https://skszymon.eu/garden/tags/cdc</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>scala</title>
-    <link>https://skszymon.eu/garden/tags/scala</link>
-    <guid>https://skszymon.eu/garden/tags/scala</guid>
+    <title>change-data-capture</title>
+    <link>https://skszymon.eu/garden/tags/change-data-capture</link>
+    <guid>https://skszymon.eu/garden/tags/change-data-capture</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>immutability</title>
-    <link>https://skszymon.eu/garden/tags/immutability</link>
-    <guid>https://skszymon.eu/garden/tags/immutability</guid>
+    <title>inkrementalna-synchronizacja</title>
+    <link>https://skszymon.eu/garden/tags/inkrementalna-synchronizacja</link>
+    <guid>https://skszymon.eu/garden/tags/inkrementalna-synchronizacja</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item><item>
-    <title>pure-functions</title>
-    <link>https://skszymon.eu/garden/tags/pure-functions</link>
-    <guid>https://skszymon.eu/garden/tags/pure-functions</guid>
+    <title>debezium</title>
+    <link>https://skszymon.eu/garden/tags/debezium</link>
+    <guid>https://skszymon.eu/garden/tags/debezium</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Tue, 22 Dec 2026 15:45:51 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:42:21 GMT</pubDate>
   </item>
     </channel>
   </rss>
