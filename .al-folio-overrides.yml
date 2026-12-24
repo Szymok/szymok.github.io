@@ -3,11 +3,11 @@ version: 1
 overrides:
   _includes/head.liquid:
     owner: al_folio_core
-    gem_version: 1.0.11
+    gem_version: 1.0.15
     upstream_path: _includes/head.liquid
-    upstream_sha256: f4e1a5a93ba324f05760652013eb0d44769ec932477a5a0afa70c271153b8278
-    local_sha256: f06484a714ab255399824e883843381cd2930320dc5c73ab4f94f7730251b35f
-    acknowledged_at: "2026-07-09"
+    upstream_sha256: 4e49d3921c880e78cab0158eeca453794c97f5ba26d0f494695fa793e56303a6
+    local_sha256: 7dbaa4cda7811f42b764ab46c2b2c0d6b534941d32fb95847148522381a7d18b
+    acknowledged_at: "2026-12-24"
   _includes/newsletter.liquid:
     owner: al_folio_core
     gem_version: 1.0.11

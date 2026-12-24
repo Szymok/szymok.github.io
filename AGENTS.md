@@ -1,6 +1,6 @@
 # Agent Guidelines for al-folio (v1.x)
 
-`al-folio` is the **starter repo** for the pluginized v1 architecture.
+This repo is the site <https://skszymon.eu> (served from the root, empty `baseurl`), built on the `al-folio` **starter** for the pluginized v1 architecture.
 
 ## Read This First
 
@@ -28,7 +28,7 @@ Run from repo root:
 npm ci
 npm run lint:prettier
 npm run lint:style-contract
-bundle exec jekyll build --baseurl /al-folio
+bundle exec jekyll build
 bash test/integration_comments.sh
 bash test/integration_plugin_toggles.sh
 bash test/integration_distill.sh
@@ -40,7 +40,7 @@ bundle exec al-folio upgrade audit
 bundle exec al-folio upgrade overrides audit
 bundle exec al-folio upgrade report
 docker compose up -d
-curl -fsS http://127.0.0.1:8080/al-folio/ >/dev/null
+curl -fsS http://127.0.0.1:8080/ >/dev/null
 docker compose logs --tail=80
 docker compose down
 ```
