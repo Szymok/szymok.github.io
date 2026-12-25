@@ -375,5 +375,6 @@ To granica między wymiarem poprawności a dokładności (Accuracy). SQL zrobi p
 
 - Wpisz wyniki do [arkusza Scorecard](/scorecard/) i ustaw SLA dla własnych reguł.
 - Masz tylko plik CSV zamiast bazy? Policz kompletność, unikalność i zakresy w [narzędziu DQ Profiler](/narzedzia/profil-danych/). Działa w przeglądarce, a plik nie jest nigdzie wysyłany.
+- Zobacz semafor z progami w działaniu na danych piłkarskich: [football-dq](https://git.skszymon.eu/football-dq) ocenia każde źródło osobno dla każdego wskaźnika (zielony, żółty, czerwony i szary „nie da się porównać"), a progi leżą w pliku, który zmienisz bez przebudowy aplikacji.
 - Sprawdź w [teście dojrzałości Data Quality](/dojrzalosc-dq/) (12 pytań, 5 minut), czy ktoś w firmie odpowiada za takie pomiary.
 - Potrzebujesz pełnego pomiaru w sześciu wymiarach z listą reguł, progami i planem naprawy? To rezultat [audytu jakości danych](/audyt-data-quality/).

@@ -53,6 +53,11 @@ Wybierz platformę, żeby zobaczyć wpisy z bloga o niej i moje ułatwienia do p
     <p>Arkusz do zbierania wyników w wymiarach jakości danych, z progami semafora.</p>
     <p class="tools-tags">DQ · arkusz · Excel</p>
   </li>
+  <li class="tools-card">
+    <h2><a href="https://git.skszymon.eu/football-dq" target="_blank" rel="noopener">football-dq</a></h2>
+    <p>Pomiar i uzgadnianie jakości danych piłkarskich z kilku publicznych źródeł: łączenie meczów, semafor zgodności i panel. Wersja 0.1, otwarte repozytorium (Rust).</p>
+    <p class="tools-tags">DQ · dane sportowe · Rust · open source</p>
+  </li>
 </ul>
 
 <style>
