@@ -6,65 +6,65 @@
       <description>Last 10 notes on 🪴 Ogród Wiedzy</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>seaborn</title>
-    <link>https://skszymon.eu/garden/tags/seaborn</link>
-    <guid>https://skszymon.eu/garden/tags/seaborn</guid>
+    <title>lint</title>
+    <link>https://skszymon.eu/garden/tags/lint</link>
+    <guid>https://skszymon.eu/garden/tags/lint</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>dimensions</title>
-    <link>https://skszymon.eu/garden/tags/dimensions</link>
-    <guid>https://skszymon.eu/garden/tags/dimensions</guid>
+    <title>syntax-check</title>
+    <link>https://skszymon.eu/garden/tags/syntax-check</link>
+    <guid>https://skszymon.eu/garden/tags/syntax-check</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>modeling</title>
-    <link>https://skszymon.eu/garden/tags/modeling</link>
-    <guid>https://skszymon.eu/garden/tags/modeling</guid>
+    <title>yaml</title>
+    <link>https://skszymon.eu/garden/tags/yaml</link>
+    <guid>https://skszymon.eu/garden/tags/yaml</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>olap</title>
-    <link>https://skszymon.eu/garden/tags/olap</link>
-    <guid>https://skszymon.eu/garden/tags/olap</guid>
+    <title>aws</title>
+    <link>https://skszymon.eu/garden/tags/aws</link>
+    <guid>https://skszymon.eu/garden/tags/aws</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>star-schema</title>
-    <link>https://skszymon.eu/garden/tags/star-schema</link>
-    <guid>https://skszymon.eu/garden/tags/star-schema</guid>
+    <title>compute</title>
+    <link>https://skszymon.eu/garden/tags/compute</link>
+    <guid>https://skszymon.eu/garden/tags/compute</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>facts</title>
-    <link>https://skszymon.eu/garden/tags/facts</link>
-    <guid>https://skszymon.eu/garden/tags/facts</guid>
+    <title>ec2</title>
+    <link>https://skszymon.eu/garden/tags/ec2</link>
+    <guid>https://skszymon.eu/garden/tags/ec2</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>measures</title>
-    <link>https://skszymon.eu/garden/tags/measures</link>
-    <guid>https://skszymon.eu/garden/tags/measures</guid>
+    <title>lambda</title>
+    <link>https://skszymon.eu/garden/tags/lambda</link>
+    <guid>https://skszymon.eu/garden/tags/lambda</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>kpi</title>
-    <link>https://skszymon.eu/garden/tags/kpi</link>
-    <guid>https://skszymon.eu/garden/tags/kpi</guid>
+    <title>ecs</title>
+    <link>https://skszymon.eu/garden/tags/ecs</link>
+    <guid>https://skszymon.eu/garden/tags/ecs</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>metrics</title>
-    <link>https://skszymon.eu/garden/tags/metrics</link>
-    <guid>https://skszymon.eu/garden/tags/metrics</guid>
+    <title>eks</title>
+    <link>https://skszymon.eu/garden/tags/eks</link>
+    <guid>https://skszymon.eu/garden/tags/eks</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item><item>
-    <title>management</title>
-    <link>https://skszymon.eu/garden/tags/management</link>
-    <guid>https://skszymon.eu/garden/tags/management</guid>
+    <title>operations</title>
+    <link>https://skszymon.eu/garden/tags/operations</link>
+    <guid>https://skszymon.eu/garden/tags/operations</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 07:50:37 GMT</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:38:27 GMT</pubDate>
   </item>
     </channel>
   </rss>
