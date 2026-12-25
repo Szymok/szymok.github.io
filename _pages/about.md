@@ -54,9 +54,9 @@ latest_posts:
     <ul class="home-links home-skills">
       {% assign garden = '/garden/quartz/01_garden/' %}
       <li><strong>Data</strong> <a href="{{ garden }}concepts--and--fundamentals/data-governance">Data Governance</a>, <a href="{{ garden }}data-management--and--governance/quality--and--observability/jako%C5%9B%C4%87-danych">Data Quality</a>, <a href="{{ garden }}data-management--and--governance/ataccama-one/master-data-management-(mdm)">MDM</a>, <a href="{{ garden }}data-management--and--governance/ataccama-one/ataccama">Ataccama ONE</a></li>
-      <li><strong>Inżynieria</strong> Python, SQL, dbt, Snowflake, ETL, SAP Data Services</li>
+      <li><strong>Inżynieria</strong> Python, <a href="{{ garden }}data-engineering/frameworks--and--tools/sql">SQL</a>, <a href="{{ garden }}data-engineering/frameworks--and--tools/dbt">dbt</a>, <a href="{{ garden }}data-engineering/frameworks--and--tools/snowflake">Snowflake</a>, <a href="{{ garden }}data-engineering/processing/etl-kontra-elt">ETL</a>, SAP Data Services</li>
       <li><strong>BI</strong> Qlik Sense, QlikView, Tableau, Google Analytics</li>
-      <li><strong>Self-hosting i ML</strong> Docker, web scraping, ML/NLP</li>
+      <li><strong>Self-hosting i ML</strong> <a href="{{ garden }}infrastructure--and--automation/cloud--and--deployment/docker">Docker</a>, web scraping, <a href="{{ garden }}ai--and--machine-learning/general-ai/uczenie-maszynowe">ML</a>/NLP</li>
     </ul>
 
     <h2 class="home-label">Certyfikaty</h2>
