@@ -52,7 +52,8 @@ latest_posts:
   <aside>
     <h2 class="home-label">Umiejętności</h2>
     <ul class="home-links home-skills">
-      <li><strong>Data</strong> Data Governance, Data Quality, MDM, Ataccama ONE</li>
+      {% assign garden = '/garden/quartz/01_garden/' %}
+      <li><strong>Data</strong> <a href="{{ garden }}concepts--and--fundamentals/data-governance">Data Governance</a>, <a href="{{ garden }}data-management--and--governance/quality--and--observability/jako%C5%9B%C4%87-danych">Data Quality</a>, <a href="{{ garden }}data-management--and--governance/ataccama-one/master-data-management-(mdm)">MDM</a>, <a href="{{ garden }}data-management--and--governance/ataccama-one/ataccama">Ataccama ONE</a></li>
       <li><strong>Inżynieria</strong> Python, SQL, dbt, Snowflake, ETL, SAP Data Services</li>
       <li><strong>BI</strong> Qlik Sense, QlikView, Tableau, Google Analytics</li>
       <li><strong>Self-hosting i ML</strong> Docker, web scraping, ML/NLP</li>
