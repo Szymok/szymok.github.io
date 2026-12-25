@@ -47,5 +47,5 @@ jobs:
         uses: lycheeverse/lychee-action@v2.0.2
         with:
           fail: true
-          # only check local links; /garden/ is built by the deploy workflow from another repo, not here
-          args: --offline --exclude '_site/garden' --verbose --no-progress '_site/**/*.html'
+          # only check local links; /garden/ is built by the deploy workflow from another repo, not here; the remap works around lychee misreading srcset entries after a comma
+          args: --offline --exclude '_site/garden' --remap '_site/blog/.*/assets/img/(.*\.webp) _site/assets/img/$1' --verbose --no-progress '_site/**/*.html'
